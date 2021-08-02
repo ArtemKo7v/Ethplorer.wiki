@@ -532,6 +532,8 @@ Get price history for the token at address 0x48c80f1f4d53d5951e5d5438b54cba84f29
 
 ### Get new tradable tokens
 
+Returns an array containing 100 new tradable tokens sorted by the addition timestamp.
+
 **Request**
 
     /getTokensNew
