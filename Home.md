@@ -58,7 +58,7 @@ _Each request should have a mandatory `apiKey` parameter._
 * [getTopTokenHolders](#get-top-token-holders)
 * [getTokenHistoryGrouped](#get-grouped-token-history)
 * [getTokenPriceHistoryGrouped](#get-grouped-token-price-history)
-* [getTokensNew](#get-tokens-new)
+* [getTokensNew](#get-new-tradable-tokens)
 
 ## Errors
 
